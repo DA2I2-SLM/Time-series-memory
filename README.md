@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2609.06006"><img alt="arXiv 2609.06006" src="https://img.shields.io/badge/arXiv-2609.06006-b31b1b"></a>
   <a href="#contributing"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-2a9d8f"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-lightgrey"></a>
   <a href="#citation"><img alt="Cite" src="https://img.shields.io/badge/cite-BibTeX-blue"></a>
 </p>
 
@@ -475,3 +476,7 @@ If you find this collection useful, please ⭐ the repository.
 <sub>Paper links point to arXiv, the DOI, or the proceedings entry. Found a wrong or dead link? Please open an issue.</sub>
 
 <sub>[⬆ back to top](#top)</sub>
+
+## License
+
+[MIT](LICENSE). The linked papers belong to their authors.
